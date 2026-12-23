@@ -1,0 +1,27 @@
+# Kid Icarus Shmup - stage 1-1 objects, one per line: segment (1-16)  column (0-15)  row (0-14)  what  [values]
+# Rows and columns are block positions in the segment (levels/1-1.txt). The object comes when the scroll brings
+# that column to the right edge. Ground enemies are given the row of the ledge they stand on.
+# Enemies follow 1-1's own group tables (group A $7CD6, group B $7D40, Reapers $7D0B/$7D75), one segment per screen
+#   (1-1's screens are segments 1-3, 5-7, 9-11, 13, 15, 16; segments 4, 8, 12, 14 are new, in the same style):
+#   1-2 Shemum; 3-5 and 7-8 Monoeye flights; 6, 9, 11 Reapers (one each); 12 Shemum; 13-14 Keron and Nettlers.
+#
+# what:  shemums FROM TO      Shemum drop from the ceiling while segments FROM-TO are on screen (refill, up to 3)
+#        monoeyes FROM TO     Monoeye flights of 4 while segments FROM-TO are on screen (a new flight when all are gone)
+#        kerons FROM TO       Keron hop in along the floor while segments FROM-TO are on screen (up to 2)
+#        reaper LENGTH        Reaper patrolling a ledge LENGTH blocks long, from the given column (row = the ledge)
+#        nettler LENGTH       Nettler on a ledge LENGTH blocks long, from the given column (row = the ledge)
+#        harp / chalice       1-1's two items, floating in the block at that column and row
+
+1   4  0  shemums 1 2
+3   0  0  monoeyes 3 5
+6   6  8  reaper 8
+7   0  0  monoeyes 7 8
+9   1  10 reaper 6
+11  7  9  reaper 6
+12  0  0  shemums 12 12
+13  0  0  kerons 13 14
+13  3  8  nettler 4
+13  10 11 nettler 6
+14  2  10 nettler 5
+5   8  4  harp
+11  4  4  chalice

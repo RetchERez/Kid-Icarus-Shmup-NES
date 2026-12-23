@@ -1,0 +1,5 @@
+rom/
+build/
+work/
+*.nes
+__pycache__/
