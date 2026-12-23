@@ -19,6 +19,13 @@ Kid Icarus (NES) as a side-scrolling shmup.
 - Walls and platforms are solid; getting pinned against the left edge is fatal
 - Passwords work as in the original
 
+## Screenshots
+
+![1-1](media/shot_1-1.png) ![1-2](media/shot_1-2.png)
+![2-1](media/shot_2-1.png) ![2-2](media/shot_2-2.png)
+![2-4](media/shot_2-4.png) ![shop](media/shot_shop.png)
+![3-1](media/shot_3-1.png) ![3-2](media/shot_3-2.png)
+
 ## Controls
 
 - D-pad: fly
