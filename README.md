@@ -82,3 +82,7 @@ Needs Python with numpy and Pillow, and ca65 / ld65 (on the PATH, or set `CC65` 
 No ROM is included. Kid Icarus belongs to Nintendo; this is an unofficial fan patch.
 
 \*AI-Directed by Retch
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
